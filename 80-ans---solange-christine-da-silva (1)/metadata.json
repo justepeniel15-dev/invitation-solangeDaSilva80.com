@@ -1,0 +1,8 @@
+{
+  "name": "80 ans - Solange Christine DA SILVA",
+  "description": "Invitation à la célébration du 80e anniversaire de naissance de Solange Christine DA SILVA - Le samedi 19 décembre 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-script: "Great Vibes", "Cormorant Garamond", cursive;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-midnight: #08152e;
+  --color-royal: #163d8c;
+  --color-sapphire: #1e52b8;
+  --color-sky-soft: #a8cff6;
+  --color-ivory: #faf7f0;
+  --color-ivory-warm: #f2ebe0;
+  --color-gold: #c9a353;
+  --color-gold-light: #ebd397;
+  --color-gold-deep: #96722b;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #08152e;
+    color: #0e2042;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+/* Signature atmospheric gradients combining midnight blue, royal blue, sky blue, ivory and gold */
+.bg-gradient-hero {
+  background:
+    radial-gradient(ellipse 85% 60% at 50% 18%, rgba(45, 110, 224, 0.42) 0%, transparent 65%),
+    radial-gradient(ellipse 65% 45% at 85% 82%, rgba(201, 163, 83, 0.22) 0%, transparent 62%),
+    radial-gradient(ellipse 60% 50% at 15% 75%, rgba(125, 185, 245, 0.2) 0%, transparent 65%),
+    linear-gradient(170deg, #061024 0%, #0d2454 38%, #163f92 70%, #091836 100%);
+}
+
+.bg-gradient-ivory-sky {
+  background:
+    radial-gradient(ellipse 90% 50% at 12% 10%, rgba(168, 207, 246, 0.36) 0%, transparent 60%),
+    radial-gradient(ellipse 70% 50% at 90% 88%, rgba(235, 211, 151, 0.26) 0%, transparent 58%),
+    linear-gradient(180deg, #faf7f0 0%, #eef5fd 48%, #faf6ec 100%);
+}
+
+.bg-gradient-photo-transition {
+  background:
+    radial-gradient(ellipse 80% 40% at 50% 0%, rgba(28, 79, 178, 0.26) 0%, transparent 70%),
+    radial-gradient(ellipse 75% 45% at 85% 95%, rgba(201, 163, 83, 0.16) 0%, transparent 60%),
+    linear-gradient(180deg, #0a1b3d 0%, #15377c 16%, #d9e8fa 42%, #faf7f0 74%, #f5efe3 100%);
+}
+
+.bg-gradient-royal-celestial {
+  background:
+    radial-gradient(circle at 18% 20%, rgba(125, 190, 250, 0.28) 0%, transparent 48%),
+    radial-gradient(circle at 82% 78%, rgba(235, 211, 151, 0.24) 0%, transparent 50%),
+    linear-gradient(135deg, #07132b 0%, #102b63 42%, #1b4aa8 74%, #0b1e46 100%);
+}
+
+.bg-gradient-programme {
+  background:
+    radial-gradient(ellipse 75% 45% at 88% 18%, rgba(168, 207, 246, 0.34) 0%, transparent 60%),
+    radial-gradient(ellipse 75% 45% at 10% 82%, rgba(235, 211, 151, 0.24) 0%, transparent 60%),
+    linear-gradient(180deg, #f3f7fd 0%, #faf7f0 50%, #ebf3fc 100%);
+}
+
+.bg-gradient-twilight-gallery {
+  background:
+    radial-gradient(ellipse 80% 50% at 20% 25%, rgba(125, 190, 250, 0.24) 0%, transparent 55%),
+    radial-gradient(ellipse 75% 45% at 82% 85%, rgba(201, 163, 83, 0.22) 0%, transparent 55%),
+    linear-gradient(175deg, #ebf3fc 0%, #1b4799 22%, #0c214d 68%, #091733 100%);
+}
+
+.bg-gradient-dresscode {
+  background:
+    radial-gradient(ellipse 85% 50% at 50% 0%, rgba(139, 194, 248, 0.36) 0%, transparent 62%),
+    radial-gradient(ellipse 65% 45% at 90% 90%, rgba(235, 211, 151, 0.28) 0%, transparent 60%),
+    linear-gradient(165deg, #f8fbff 0%, #e4effc 46%, #faf6ee 100%);
+}
+
+.bg-gradient-contacts {
+  background:
+    radial-gradient(circle at 20% 15%, rgba(125, 190, 250, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 80% 85%, rgba(235, 211, 151, 0.2) 0%, transparent 48%),
+    linear-gradient(160deg, #091938 0%, #13357a 48%, #071329 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(120deg, #c9a353 0%, #f5e2ad 45%, #d6b261 72%, #b08939 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gold-deep-gradient {
+  background: linear-gradient(125deg, #8b6722 0%, #c69d49 52%, #7d5b1c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gold-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 163, 83, 0.45) 20%,
+    rgba(235, 211, 151, 0.95) 50%,
+    rgba(201, 163, 83, 0.45) 80%,
+    transparent 100%
+  );
+}
+
+.bg-wave-sapphire {
+  background:
+    radial-gradient(ellipse 85% 55% at 15% 15%, rgba(124, 192, 245, 0.28) 0%, transparent 60%),
+    radial-gradient(ellipse 80% 55% at 88% 75%, rgba(201, 163, 83, 0.16) 0%, transparent 58%),
+    linear-gradient(180deg, #275698 0%, #1C4585 45%, #163973 100%);
+}
+
+.bg-paper-grain {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0),
+    radial-gradient(rgba(8, 21, 46, 0.08) 1px, transparent 0);
+  background-size: 18px 18px;
+  background-position: 0 0, 9px 9px;
+}
+
+.envelope-scene {
+  perspective: 1100px;
+}
+
+.envelope-flap {
+  transform-style: preserve-3d;
+  backface-visibility: visible;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

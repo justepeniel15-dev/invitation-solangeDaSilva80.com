@@ -1,0 +1,13 @@
+# The app (Vite + React, managed with Bun) lives in a subfolder of the repo.
+[build]
+  base = "80-ans---solange-christine-da-silva (1)"
+  # Install dependencies first: some deploy paths run the command without an install step
+  command = "bun install && bun run build"
+  # Relative to the base directory
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 needs Node 20.19+ / 22.12+
+  NODE_VERSION = "24"
+  # bun.lock uses a lockfile format that older Bun releases can't parse
+  BUN_VERSION = "1.4.5"
